@@ -76,7 +76,7 @@ public class MemoryGameFace extends JFrame {
     private LinkedBlockingQueue<Integer> clicks;
 
     public static void main(String args[]) {
-        new MemoryGame();
+        new MemoryGameArray();
     }
 
     public MemoryGameFace() {
